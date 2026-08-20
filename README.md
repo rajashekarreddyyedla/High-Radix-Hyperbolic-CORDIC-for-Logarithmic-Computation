@@ -1,0 +1,2 @@
+# High-Radix-Hyperbolic-CORDIC-for-Logarithmic-Computation
+Optimized, synthesizable 16-bit FPGA implementation of a High-Radix Generalized Hyperbolic CORDIC (HGH-CORDIC) architecture in Verilog HDL to compute the base-2 logarithm ($\log_2(x)$). This architecture is designed specifically for high-speed Automatic Gain Control (AGC) and signal processing applications where silicon area efficiency is critical
